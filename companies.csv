@@ -1,0 +1,4 @@
+name,domain,industry,employees_min,employees_max,country,city
+Example Inc,example.com,tech,10,100,usa,
+Acme Corp,acme.com,saas,50,200,usa,
+Test Company,test.org,ecommerce,,50,germany,

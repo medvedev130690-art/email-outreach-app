@@ -1,0 +1,28 @@
+# Скопируйте в config.yaml и заполните своими данными
+
+# Hunter.io — для поиска email (опционально)
+# Бесплатно: https://hunter.io/api
+hunter_api_key: "your-hunter-api-key"
+
+# SMTP для рассылки (Gmail, Yandex, Mail.ru и т.д.)
+smtp:
+  host: "smtp.gmail.com"
+  port: 587
+  username: "your-email@gmail.com"
+  password: "your-app-password"  # для Gmail: App Password, не обычный пароль
+  use_tls: true
+  from_name: "Your Name"
+
+# Фильтры компаний
+filters:
+  industries: []           # ["tech", "saas", "ecommerce"]
+  employees_min: null
+  employees_max: null
+  countries: []            # ["usa", "germany"]
+  cities: []
+  exclude_domains: []      # ["competitor.com"]
+
+# Рассылка
+campaign:
+  delay_seconds: 2         # пауза между письмами (антиспам)
+  max_per_day: 100         # лимит в день (null = без лимита)

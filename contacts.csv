@@ -1,0 +1,4 @@
+company,domain,email,confidence,source
+Example Inc,example.com,info@example.com,50,pattern
+Acme Corp,acme.com,info@acme.com,50,pattern
+Test Company,test.org,info@test.org,50,pattern

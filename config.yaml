@@ -1,0 +1,31 @@
+body: 'Hello {{company_name}},
+
+
+  I''m reaching out regarding a potential collaboration.
+
+
+  Best regards
+
+  '
+history:
+  avoid_duplicates: false
+  days: 0
+hunter_api_key: ''
+recent_files:
+- /Users/medvedev/Desktop/RSI - Все email.csv
+- /Users/medvedev/Desktop/RSI - металл .csv
+- /Users/medvedev/Desktop/ Тест.csv
+- /Users/medvedev/Desktop/Новая таблица - Лист1 (1).csv
+senders:
+- rsigarant.spb@gmail.com
+smtp:
+  delay_seconds: 10.0
+  from_name: ''
+  host: smtp.gmail.com
+  max_per_day: null
+  max_per_run: null
+  password: ''
+  port: '587'
+  use_tls: true
+  username: rsigarant.spb@gmail.com
+subject: Partnership — {{company_name}}
